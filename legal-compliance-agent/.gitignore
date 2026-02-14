@@ -1,0 +1,10 @@
+# Database files (generated, not committed)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# Environment files (contain secrets)
+config/.env
+
+# OS files
+.DS_Store
